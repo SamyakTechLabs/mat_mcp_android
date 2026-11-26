@@ -40,7 +40,7 @@ Do not place a URL in a local `command` field.
 
 ### Deploy on Render Free
 
-1. Push this source to a private GitHub repository, excluding caches and secrets.
+1. Push this source to GitHub, excluding caches and secrets. The current repository is public: https://github.com/SamyakTechLabs/mat_mcp_android.
 2. In Render, connect GitHub and grant access to this repository.
 3. Create a Blueprint from `render.yaml`, or a Web Service with Docker runtime,
    the **Free** instance plan, and health check `/health`.
@@ -51,7 +51,7 @@ The hostname in the examples is a placeholder, not a deployed service.
 Render supplies `PORT` and `RENDER_EXTERNAL_HOSTNAME` automatically. HTTPS
 terminates at Render; the container binds HTTP to `0.0.0.0:$PORT` internally.
 There is no database, persistent disk or paid service in the deployment blueprint.
-Render needs repository access to build the private source; users of the MCP URL
+Render needs repository access to build the source; users of the MCP URL
 receive only tool results, not access to the repository.
 
 Render Free currently sleeps after 15 minutes without inbound traffic and may

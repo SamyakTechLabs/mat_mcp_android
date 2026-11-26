@@ -13,6 +13,6 @@ Independent Kotlin/JVM read-only MCP server; Android project source is not requi
 - No machine-specific/private paths, keys, APKs, source or caches in binary distributions. Do not publish or edit user app configuration unless requested.
 
 - Default launch remains stdio. `--http` serves stateless Streamable HTTP at `/mcp` and health at `/health` using the official SDK; no local installation is needed by remote clients.
-- Render deployment must use `plan: free`, Docker, Java 17, non-root runtime, PORT and RENDER_EXTERNAL_HOSTNAME. Keep GitHub private. Never claim deployment or a hostname until verified live.
+- Render deployment must use `plan: free`, Docker, Java 17, non-root runtime, PORT and RENDER_EXTERNAL_HOSTNAME. The user selected the public SamyakTechLabs/mat_mcp_android repository; keep credentials and private data out of source. Never claim deployment or a hostname until verified live.
 - Preserve the 64 KiB inbound body bound, 16 active POST limit, SDK Host/Origin validation, independent clients and HTTP/stdio tests. No personal auth, SSE stream or database is added.
 - Docker context and GitHub must exclude secrets, caches, build output and machine paths. Configure trusted custom domains/origins explicitly; do not disable host protection.

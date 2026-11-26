@@ -27,3 +27,5 @@
 
 - Verification: 28 tests passed; test/installDist/distZip/sourceZip succeeded. Extracted ZIP initialized/listed five tools and shut down on EOF from an unrelated path with spaces. HTTP initialized, accepted exact Render hostname, rejected hostile Host and completed a real public mat_list_years call. No Docker engine is installed locally; CI includes Docker build/start/health checks, pending GitHub upload.
 - Independent review found no blocking defects. GitHub sign-in and Render account connection remain pending; no repository or deployment has been created.
+
+- User update: publish to the public SamyakTechLabs/mat_mcp_android repository. This supersedes the original private-repository requirement.
