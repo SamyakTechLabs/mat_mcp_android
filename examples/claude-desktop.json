@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "mat": {
+      "command": "/absolute/path/to/mat-mcp-0.4.0/bin/mat-mcp"
+    }
+  }
+}

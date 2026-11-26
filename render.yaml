@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: mat-mcp
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: JAVA_OPTS
+        value: -Xms32m -Xmx256m -XX:MaxMetaspaceSize=128m -XX:ActiveProcessorCount=2 -XX:+ExitOnOutOfMemoryError

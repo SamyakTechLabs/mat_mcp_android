@@ -1,0 +1,5 @@
+# Replace YOUR-SERVICE with the actual Render hostname after deployment.
+[mcp_servers.mat]
+url = "https://YOUR-SERVICE.onrender.com/mcp"
+startup_timeout_sec = 120
+tool_timeout_sec = 60
