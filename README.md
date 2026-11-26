@@ -167,3 +167,7 @@ reference only; Main does not register or instantiate runtime tools. Historical
 protocol docs are not current setup instructions and are excluded from the binary
 ZIP. Do not enable obsolete runtime tools without a separately implemented,
 verified data source and authorization design.
+
+GitHub CI builds and starts the Docker image. Its health probe retries transient
+connection resets/refusals during JVM startup with bounded timeouts; container logs
+are retained in the workflow output if startup fails.

@@ -17,6 +17,6 @@ jobs:
       - run: ./gradlew --no-daemon test installDist distZip sourceZip
       - run: docker build --tag mat-mcp:ci .
       - run: docker run --detach --name mat-mcp-ci -p 8080:8080 mat-mcp:ci
-      - run: curl --fail --retry 15 --retry-delay 2 --retry-connrefused http://localhost:8080/health
+      - run: curl --fail --retry 15 --retry-delay 2 --retry-connrefused --retry-all-errors --connect-timeout 2 --max-time 5 --retry-max-time 60 http://localhost:8080/health
       - if: always()
         run: docker logs mat-mcp-ci
